@@ -1,17 +1,12 @@
-import java.util.Scanner;
-class main{
-public static void main(String args[]){
-int count=10, num1 = 0, num2 =1;
-System.out.println("fibonacci series of "+ count + "numbers:" );
+// prime number check
+//break statement
+//step 1 : check if a number is prime 
+//step 2 : optemize the prime check by btreaking out of the loop
+//step 3 handle edge cases
+// step 4 test the program with various inputs
 
-int i =1;
-while(i<=count){
-    System.out.println(num1+"");
+import java.util.Scanner
 
-    int sumOfprevtwo= num1 + num2;
-    num1 = num2;
-    num2 = sumOfprevtwo;
-    i++;
-}
-}
+public class PrimeNoDemo{
+    
 }
